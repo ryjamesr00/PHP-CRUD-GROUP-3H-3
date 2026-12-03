@@ -12,7 +12,7 @@ A PHP and MySQL-based web application for managing student records using CRUD op
 Member  Responsibility 
 - Member 1 – Rimorin, Ryan James S. - Database and CREATE 
 - Member 2 – Dagmil, Ernest Angelo A. - READ and SEARCH 
-- Member 3 – Jetro - UPDATE 
+- Member 3 – Bilibli, Jethro D. - UPDATE 
 - Member 4 – Tabarrejo, Van Laurenz                            V. - DELETE and Integration 
 
 ## Technologies Used
