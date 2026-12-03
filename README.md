@@ -13,7 +13,7 @@ Member  Responsibility
 - Member 1 – Rimorin - Database and CREATE 
 - Member 2 – Dagmil, Ernest Angelo A. - READ and SEARCH 
 - Member 3 – [nime] - UPDATE 
-- Member 4 – Tabarrejo, Van Laurenz V. - DELETE and Integration 
+- Member 4 – Tabarrejo, Van Laurenz                             V. - DELETE and Integration 
 
 ## Technologies Used
 - PHP
